@@ -1,0 +1,5 @@
+# Direct Python dependencies of the tested CPU example (64-bit CPython 3.11).
+# This records the reference environment. No original training environment was recovered.
+numpy==1.26.2
+pandas==1.5.3
+torch==2.0.1
